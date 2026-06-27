@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sekolah Inspirasi | Saya Bisa</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <header class="site-header">
+    <div class="container header-grid">
+      <a href="#home" class="brand">Sekolah Inspirasi</a>
+      <button class="menu-toggle" aria-label="Buka navigasi">☰</button>
+      <nav class="site-nav">
+        <a href="#home">Beranda</a>
+        <a href="#programs">Program</a>
+        <a href="#facilities">Fasilitas</a>
+        <a href="#inventory">Inventaris</a>
+        <a href="#administration">Administrasi</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Masa depan dimulai di sini</span>
+          <h1>Belajar kreatif, berkembang percaya diri, dan siap melangkah</h1>
+          <p>Kami memadukan kurikulum modern, fasilitas unggul, dan lingkungan inklusif untuk membentuk generasi masa depan yang cakap dan berdaya saing.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Daftar Sekarang</a>
+            <a href="#programs" class="btn btn-secondary">Lihat Program</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card__top">
+            <div>
+              <p class="stat-title">100+</p>
+              <p class="stat-label">Program Eksplorasi</p>
+            </div>
+            <div>
+              <p class="stat-title">30+</p>
+              <p class="stat-label">Fasilitas Terpadu</p>
+            </div>
+          </div>
+          <div class="hero-card__body">
+            <p>Program ilmiah, teknologi, seni, dan kepemimpinan dalam satu pengalaman sekolah yang menyenangkan dan penuh inspirasi.</p>
+          </div>
+          <div class="hero-card__footer">
+            <span>Preschool • SD • SMP • SMA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section container" id="features">
+      <div class="section-heading">
+        <span class="eyebrow">Fitur Sekolah</span>
+        <h2>Lingkungan belajar yang mendukung prestasi dan kreativitas</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Guru Profesional</h3>
+          <p>Pendampingan personal dengan guru berpengalaman untuk membantu setiap anak meraih potensi terbaik.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Pembelajaran Hybrid</h3>
+          <p>Kombinasi kelas tatap muka dan digital learning untuk mendukung gaya belajar modern.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Program Ekstrakurikuler</h3>
+          <p>Klub robotik, musik, olahraga, dan literasi yang memperkaya kemampuan sosial dan kreativitas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="programs-section" id="programs">
+      <div class="container section-heading">
+        <span class="eyebrow">Program Unggulan</span>
+        <h2>Rangkaian program yang siap membangun karakter dan keterampilan</h2>
+      </div>
+      <div class="container program-grid">
+        <article class="program-card">
+          <h3>Belajar Sains Interaktif</h3>
+          <p>Praktikum dan proyek STEM untuk membangun keterampilan problem solving dan rasa ingin tahu.</p>
+        </article>
+        <article class="program-card">
+          <h3>Bahasa Global</h3>
+          <p>Kurikulum bilingual dan kelas public speaking untuk menumbuhkan kepercayaan diri berkomunikasi.</p>
+        </article>
+        <article class="program-card">
+          <h3>Seni & Kreativitas</h3>
+          <p>Workshop seni visual, teater, dan desain untuk menyalurkan bakat dan imajinasi siswa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container facilities-section" id="facilities">
+      <div class="section-heading">
+        <span class="eyebrow">Fasilitas</span>
+        <h2>Fasilitas modern yang mendukung proses belajar setiap hari</h2>
+      </div>
+      <div class="facility-grid">
+        <article class="facility-card">
+          <h3>Laboratorium STEM</h3>
+          <p>Ruang eksperimen lengkap dengan alat sains dan teknologi terbaru.</p>
+        </article>
+        <article class="facility-card">
+          <h3>Perpustakaan Digital</h3>
+          <p>Koleksi buku, jurnal, dan e-learning untuk memperluas wawasan siswa.</p>
+        </article>
+        <article class="facility-card">
+          <h3>Studio Seni</h3>
+          <p>Ruang kreatif untuk seni rupa, musik, dan pertunjukan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="inventory-section container" id="inventory">
+      <div class="section-heading">
+        <span class="eyebrow">Inventaris Sekolah</span>
+        <h2>Kelola perlengkapan dan fasilitas dengan transparan</h2>
+      </div>
+      <div class="inventory-tools">
+        <button class="inventory-filter active-filter" data-filter="all">Semua</button>
+        <button class="inventory-filter" data-filter="laboratorium">Laboratorium</button>
+        <button class="inventory-filter" data-filter="perpustakaan">Perpustakaan</button>
+        <button class="inventory-filter" data-filter="ruang-multifungsi">Ruang Multifungsi</button>
+      </div>
+      <div class="inventory-grid">
+        <article class="inventory-card" data-category="laboratorium">
+          <h3>Komputer Lab</h3>
+          <p>30 unit komputer dengan perangkat lunak edukasi terbaru.</p>
+          <span class="inventory-meta">Kategori: Laboratorium • Stok: 30</span>
+        </article>
+        <article class="inventory-card" data-category="laboratorium">
+          <h3>Peralatan Sains</h3>
+          <p>Alat praktikum kimia dan fisika untuk eksperimen kelas.</p>
+          <span class="inventory-meta">Kategori: Laboratorium • Stok: 18</span>
+        </article>
+        <article class="inventory-card" data-category="perpustakaan">
+          <h3>Buku Referensi</h3>
+          <p>Koleksi buku kurikulum, literatur anak, dan penunjang riset.</p>
+          <span class="inventory-meta">Kategori: Perpustakaan • Stok: 2.500+</span>
+        </article>
+        <article class="inventory-card" data-category="perpustakaan">
+          <h3>Perangkat Akses Digital</h3>
+          <p>Tablet dan scanner untuk membaca dan penelitian digital.</p>
+          <span class="inventory-meta">Kategori: Perpustakaan • Stok: 20</span>
+        </article>
+        <article class="inventory-card" data-category="ruang-multifungsi">
+          <h3>Proyektor Multimedia</h3>
+          <p>Perangkat presentasi untuk magang, seminar, dan kegiatan kreatif.</p>
+          <span class="inventory-meta">Kategori: Ruang Multifungsi • Stok: 6</span>
+        </article>
+        <article class="inventory-card" data-category="ruang-multifungsi">
+          <h3>Peralatan Olahraga</h3>
+          <p>Keranjang basket, bola, dan matras untuk pendidikan jasmani.</p>
+          <span class="inventory-meta">Kategori: Ruang Multifungsi • Stok: 40+</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="admin-section container" id="administration">
+      <div class="section-heading">
+        <span class="eyebrow">Administrasi</span>
+        <h2>Pelayanan administrasi dan manajemen yang transparan</h2>
+      </div>
+      <div class="admin-grid">
+        <article class="admin-card">
+          <h3>Manajemen Sekolah</h3>
+          <p>Tim administrasi kami mengatur proses akademik, keuangan, dan arsip dengan sistem yang rapi.</p>
+          <ul>
+            <li>Penerimaan siswa baru</li>
+            <li>Pengelolaan data guru dan siswa</li>
+            <li>Laporan keuangan dan absensi</li>
+          </ul>
+        </article>
+        <article class="admin-card">
+          <h3>Prosedur Pendaftaran</h3>
+          <p>Mudah dan cepat dengan tahapan digital untuk calon siswa dan orang tua.</p>
+          <ol>
+            <li>Isi formulir online</li>
+            <li>Verifikasi dokumen</li>
+            <li>Jadwalkan wawancara dan tur sekolah</li>
+          </ol>
+        </article>
+        <article class="admin-card">
+          <h3>Pelayanan Orang Tua</h3>
+          <p>Koordinasi yang jelas melalui email, telepon, dan dukungan jadwal kunjungan.</p>
+          <ul>
+            <li>Informasi ujian dan rapor</li>
+            <li>Update kegiatan sekolah</li>
+            <li>Permohonan surat keterangan</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonial-section" id="testimonials">
+      <div class="container section-heading">
+        <span class="eyebrow">Testimoni</span>
+        <h2>Pendapat orang tua dan siswa tentang pengalaman belajar</h2>
+      </div>
+      <div class="container testimonial-grid">
+        <article class="testimonial-card">
+          <p>"Anak saya jadi lebih percaya diri dan aktif. Guru-gurunya ramah dan selalu mendukung setiap langkahnya."</p>
+          <span>— Ibu Sari, Orang Tua</span>
+        </article>
+        <article class="testimonial-card">
+          <p>"Belajar di sekolah ini seru karena ada banyak kegiatan kreatif dan teknologi. Saya suka kelas robotiknya!"</p>
+          <span>— Budi, Siswa SD</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container section-heading">
+        <span class="eyebrow">Hubungi Kami</span>
+        <h2>Siap bergabung? Kirim pertanyaan atau jadwalkan kunjungan</h2>
+      </div>
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h3>Informasi Sekolah</h3>
+          <p>Jl. Cendekia No. 12, Jakarta Selatan</p>
+          <p>Email: info@saya-bisa.sch.id</p>
+          <p>Telp: (021) 555-1234</p>
+          <div class="contact-highlights">
+            <span>Waktu operasional: Senin–Jumat, 08:00–16:00</span>
+            <span>Pendaftaran dibuka sepanjang tahun</span>
+            <span>Pelayanan administrasi responsif</span>
+          </div>
+        </div>
+        <form class="contact-form" id="registration-form">
+          <label for="name">Nama Lengkap</label>
+          <input type="text" id="name" name="name" placeholder="Nama Anda" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tanyakan tentang program atau jadwal kunjungan" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          <p class="form-feedback" id="form-feedback"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="current-year"></span> Sekolah Inspirasi. Semua hak dilindungi.</p>
+      <nav class="footer-nav">
+        <a href="#home">Beranda</a>
+        <a href="#programs">Program</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
